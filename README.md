@@ -26,7 +26,8 @@ Full-stack developer building production-grade autonomous agent systems and Mode
 [![Latest release](https://img.shields.io/github/v/release/A7mdMe/abg-gadgets?label=release)](https://github.com/A7mdMe/abg-gadgets/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/A7mdMe/abg-gadgets/blob/main/LICENSE)
 
-- **Monitoring:** Local PC resources, Linux or Oracle Cloud servers over HTTPS, and remaining Codex usage limits.
+- **Codex Meter:** Remaining 5-hour and weekly Codex limits, with a live countdown to each reset.
+- **System Monitoring:** Local PC resources, and Linux or Oracle Cloud servers over HTTPS.
 - **Clipboard Manager:** Searchable history for text, images and files, with Quick Paste and no network requests.
 - **Clock & Weather:** Local time, two-day forecast and optional air quality.
 - **Your Own Credentials:** None are bundled. Keys are stored on your PC and sent only to the service they belong to.
