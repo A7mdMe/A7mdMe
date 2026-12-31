@@ -38,7 +38,7 @@ Full-stack developer building production-grade autonomous agent systems and Mode
 ---
 
 ### 🚀 Featured Project: [MCP Production Kit](https://github.com/A7mdMe/mcp-production-kit)
-> **The enterprise-ready, type-safe TypeScript starter kit for Model Context Protocol (MCP v2024-11-05).**
+> **A type-safe TypeScript starter kit for Model Context Protocol (MCP) servers. Supports protocol versions 2024-11-05 to 2025-11-25.**
 
 [![A7mdMe/mcp-production-kit MCP server](https://glama.ai/mcp/servers/A7mdMe/mcp-production-kit/badges/score.svg)](https://glama.ai/mcp/servers/A7mdMe/mcp-production-kit)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0%2B-blue.svg)](https://www.typescriptlang.org/)
@@ -50,7 +50,7 @@ Full-stack developer building production-grade autonomous agent systems and Mode
 - **Glama Grade B Verified:** Introspected and evaluated on Glama MCP Registry.
 
 📦 **Open Source Repository:** [github.com/A7mdMe/mcp-production-kit](https://github.com/A7mdMe/mcp-production-kit)  
-⚡ **Commercial Pro Pack ($19):** [Whop Instant Checkout](https://whop.com/checkout/plan_eiKHeRpooY3yc) (Cloudflare Workers edge template, PostgreSQL connector, Docker Compose).
+⚡ **Commercial Pro Pack ($19):** [Whop Instant Checkout](https://whop.com/checkout/plan_eiKHeRpooY3yc) (read-only PostgreSQL and SQLite connectors, Cloudflare Workers template, Docker Compose, tests included).
 
 ---
 
